@@ -1,0 +1,32 @@
+{
+  "101": {
+    "run_count": 3,
+    "same_initialization": true,
+    "same_training_batches": true,
+    "test_evaluation_counts": [
+      1,
+      1,
+      1
+    ]
+  },
+  "202": {
+    "run_count": 3,
+    "same_initialization": true,
+    "same_training_batches": true,
+    "test_evaluation_counts": [
+      1,
+      1,
+      1
+    ]
+  },
+  "303": {
+    "run_count": 3,
+    "same_initialization": true,
+    "same_training_batches": true,
+    "test_evaluation_counts": [
+      1,
+      1,
+      1
+    ]
+  }
+}

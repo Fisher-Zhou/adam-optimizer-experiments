@@ -1,0 +1,68 @@
+{
+  "quadratic": {
+    "eigenvalues": [
+      1,
+      10000
+    ],
+    "steps": 1500,
+    "validation_seeds": [
+      10,
+      11,
+      12
+    ],
+    "test_seeds": [
+      201,
+      202,
+      203,
+      204,
+      205
+    ],
+    "momentum": 0.9,
+    "lr_candidates": {
+      "adam": [
+        0.001,
+        0.0031622776601683794,
+        0.01,
+        0.03162277660168379,
+        0.1,
+        0.31622776601683794,
+        1.0,
+        3.1622776601683795,
+        10.0,
+        31.622776601683793,
+        100.0
+      ],
+      "sgdm": [
+        1e-07,
+        3.162277660168379e-07,
+        1e-06,
+        3.162277660168379e-06,
+        1e-05,
+        3.1622776601683795e-05,
+        0.0001,
+        0.00031622776601683794,
+        0.001,
+        0.0031622776601683794,
+        0.01
+      ]
+    },
+    "range_expansion": "The initial Adam tuning grid ended at 1, selected at its upper bound. Expanded both methods to 11 rates, then evaluated on five fresh seeds 201-205.",
+    "criterion": "mean log10(relative objective) over last 150 steps, averaged over 3 tuning starts"
+  },
+  "counterexample": {
+    "gradients": [
+      3,
+      -1,
+      -1
+    ],
+    "beta1": 0,
+    "eps": 1e-08,
+    "steps": 30000,
+    "lr": "0.1/sqrt(t)",
+    "projection": [
+      -1,
+      1
+    ],
+    "bias_correction": true
+  }
+}

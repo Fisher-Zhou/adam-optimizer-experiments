@@ -1,0 +1,7 @@
+seed,comparison,test_ce_difference
+101,adam_l2 minus adam,-0.005048483610153198
+101,adamw minus adam,-0.01836865022778511
+202,adam_l2 minus adam,0.01481281965970993
+202,adamw minus adam,0.022656898945569992
+303,adam_l2 minus adam,0.005989927798509598
+303,adamw minus adam,-0.007848352193832397

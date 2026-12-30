@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/karpathy/nanoGPT",
+  "archived": false,
+  "pushed_at": "2025-11-12T19:52:34Z",
+  "license": "MIT",
+  "commit": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291",
+  "commit_date": "2025-11-12T19:52:34Z",
+  "message": "Update README to mention nanochat and deprecation\n\nAdded a note about the deprecation of nanoGPT and the introduction of nanochat."
+}

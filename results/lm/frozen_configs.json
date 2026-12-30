@@ -1,0 +1,154 @@
+{
+  "frozen_unix": 1794360843.8496199,
+  "selected": {
+    "adam": {
+      "config": {
+        "method": "adam",
+        "lr": 0.01,
+        "decay": 0.0,
+        "seed": 17,
+        "phase": "pilot",
+        "steps": 400,
+        "context": 64,
+        "batch_size": 16,
+        "n_layer": 2,
+        "n_head": 4,
+        "n_embd": 128,
+        "dropout": 0.0,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "warmup_steps": 50,
+        "min_lr_ratio": 0.1,
+        "grad_clip": 1.0,
+        "eval_batches": 32,
+        "eval_interval": 50,
+        "data_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+        "model_sha256": "7c01703240dbec5d554527dc666e35b3df8391d0b117fddc07afcf325a21d11c",
+        "implementation_version": 1
+      },
+      "run_id": "pilot_adam_lr0.01_wd0_s17_n400",
+      "val_ce": 2.044259797781706,
+      "boundary": {
+        "lr": false,
+        "decay": false
+      },
+      "searched_lrs": [
+        0.0003,
+        0.001,
+        0.003,
+        0.01,
+        0.03
+      ],
+      "searched_decays": [
+        0.0
+      ]
+    },
+    "adam_l2": {
+      "config": {
+        "method": "adam_l2",
+        "lr": 0.01,
+        "decay": 1e-07,
+        "seed": 17,
+        "phase": "pilot",
+        "steps": 400,
+        "context": 64,
+        "batch_size": 16,
+        "n_layer": 2,
+        "n_head": 4,
+        "n_embd": 128,
+        "dropout": 0.0,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "warmup_steps": 50,
+        "min_lr_ratio": 0.1,
+        "grad_clip": 1.0,
+        "eval_batches": 32,
+        "eval_interval": 50,
+        "data_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+        "model_sha256": "7c01703240dbec5d554527dc666e35b3df8391d0b117fddc07afcf325a21d11c",
+        "implementation_version": 1
+      },
+      "run_id": "pilot_adam_l2_lr0.01_wd1e-07_s17_n400",
+      "val_ce": 2.055347543209791,
+      "boundary": {
+        "lr": false,
+        "decay": true
+      },
+      "searched_lrs": [
+        0.0003,
+        0.001,
+        0.003,
+        0.01,
+        0.03
+      ],
+      "searched_decays": [
+        1e-07,
+        1e-05,
+        0.001,
+        0.1
+      ]
+    },
+    "adamw": {
+      "config": {
+        "method": "adamw",
+        "lr": 0.01,
+        "decay": 1e-05,
+        "seed": 17,
+        "phase": "pilot",
+        "steps": 400,
+        "context": 64,
+        "batch_size": 16,
+        "n_layer": 2,
+        "n_head": 4,
+        "n_embd": 128,
+        "dropout": 0.0,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "warmup_steps": 50,
+        "min_lr_ratio": 0.1,
+        "grad_clip": 1.0,
+        "eval_batches": 32,
+        "eval_interval": 50,
+        "data_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+        "model_sha256": "7c01703240dbec5d554527dc666e35b3df8391d0b117fddc07afcf325a21d11c",
+        "implementation_version": 1
+      },
+      "run_id": "pilot_adamw_lr0.01_wd1e-05_s17_n400",
+      "val_ce": 2.0417674146592617,
+      "boundary": {
+        "lr": false,
+        "decay": true
+      },
+      "searched_lrs": [
+        0.0003,
+        0.001,
+        0.003,
+        0.01,
+        0.03
+      ],
+      "searched_decays": [
+        1e-05,
+        0.001,
+        0.1,
+        1.0
+      ]
+    }
+  },
+  "criterion": "minimum final-step validation CE at identical pilot budget; no test evaluations",
+  "pilot_trials": 45,
+  "final_seeds": [
+    101,
+    202,
+    303
+  ],
+  "final_steps": 1200
+}

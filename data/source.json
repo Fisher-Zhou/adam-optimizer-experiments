@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/karpathy/char-rnn",
+  "commit": "6f9487a6fe5b420b7ca9afb0d7c078e37c1d1b4e",
+  "commit_date": "2016-04-30T19:15:35Z",
+  "source_url": "https://raw.githubusercontent.com/karpathy/char-rnn/6f9487a6fe5b420b7ca9afb0d7c078e37c1d1b4e/data/tinyshakespeare/input.txt",
+  "bytes": 1115394,
+  "sha256": "86C4E6AA9DB7C042EC79F339DCB96D42B0075E16B8FC2E86BF0CA57E2DC565ED"
+}

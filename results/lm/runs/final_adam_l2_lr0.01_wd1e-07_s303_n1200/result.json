@@ -1,0 +1,92 @@
+{
+  "config": {
+    "method": "adam_l2",
+    "lr": 0.01,
+    "decay": 1e-07,
+    "seed": 303,
+    "phase": "final",
+    "steps": 1200,
+    "context": 64,
+    "batch_size": 16,
+    "n_layer": 2,
+    "n_head": 4,
+    "n_embd": 128,
+    "dropout": 0.0,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "warmup_steps": 50,
+    "min_lr_ratio": 0.1,
+    "grad_clip": 1.0,
+    "eval_batches": 32,
+    "eval_interval": 100,
+    "data_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+    "model_sha256": "7c01703240dbec5d554527dc666e35b3df8391d0b117fddc07afcf325a21d11c",
+    "implementation_version": 1
+  },
+  "run_id": "final_adam_l2_lr0.01_wd1e-07_s303_n1200",
+  "status": "complete",
+  "parameters": 413312,
+  "parameter_groups": {
+    "decay": [
+      "transformer.wte.weight",
+      "transformer.wpe.weight",
+      "transformer.h.0.attn.c_attn.weight",
+      "transformer.h.0.attn.c_proj.weight",
+      "transformer.h.0.mlp.c_fc.weight",
+      "transformer.h.0.mlp.c_proj.weight",
+      "transformer.h.1.attn.c_attn.weight",
+      "transformer.h.1.attn.c_proj.weight",
+      "transformer.h.1.mlp.c_fc.weight",
+      "transformer.h.1.mlp.c_proj.weight"
+    ],
+    "no_decay": [
+      "transformer.h.0.ln_1.weight",
+      "transformer.h.0.ln_1.bias",
+      "transformer.h.0.attn.c_attn.bias",
+      "transformer.h.0.attn.c_proj.bias",
+      "transformer.h.0.ln_2.weight",
+      "transformer.h.0.ln_2.bias",
+      "transformer.h.0.mlp.c_fc.bias",
+      "transformer.h.0.mlp.c_proj.bias",
+      "transformer.h.1.ln_1.weight",
+      "transformer.h.1.ln_1.bias",
+      "transformer.h.1.attn.c_attn.bias",
+      "transformer.h.1.attn.c_proj.bias",
+      "transformer.h.1.ln_2.weight",
+      "transformer.h.1.ln_2.bias",
+      "transformer.h.1.mlp.c_fc.bias",
+      "transformer.h.1.mlp.c_proj.bias",
+      "transformer.ln_f.weight",
+      "transformer.ln_f.bias"
+    ]
+  },
+  "initial_state_sha256": "340842b1750b7ff12fca3a497e8ee2359a0958bfcde4a0ff03386368c37b21d4",
+  "final_state_sha256": "45369fde26a1f7bd2db05ec5b67db26858aff85f3bf5c9644897f28b292b34e3",
+  "train_batch_stream_sha256": "f123f0fe37421c4249c7d0536e56e56493daff65e293de32f46b633d87b4fc92",
+  "tokens_processed": 1228800,
+  "final": {
+    "step": 1200,
+    "train_ce": 1.6500255912542343,
+    "val_ce": 1.767123606055975,
+    "train_perplexity": 5.207113082029471,
+    "val_perplexity": 5.853990737728216,
+    "gradient_norm_before_clip": 0.49567940831184387,
+    "matrix_parameter_norm": 87.45960235595703,
+    "matrix_update_norm": 0.13660964369773865,
+    "update_parameter_ratio": 0.0015620253123492449
+  },
+  "test": {
+    "ce": 1.8663555942475796,
+    "perplexity": 6.464693450051647,
+    "batch_ce_std": 0.06446154833550916
+  },
+  "walltime_seconds": 22.86879339999996,
+  "evaluation_seconds_train_val": 2.9925798999997824,
+  "evaluation_seconds_test": 0.11082949999990888,
+  "test_evaluated_unix": 1794360980.9222329,
+  "mean_training_step_ms": 16.471153333333557,
+  "test_evaluation_count": 1
+}

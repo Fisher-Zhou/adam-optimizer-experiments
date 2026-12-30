@@ -1,0 +1,19 @@
+{
+  "python": "3.11.3",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "torch": "2.3.0+cu118",
+  "numpy": "1.26.4",
+  "cuda_runtime": "11.8",
+  "device": "cuda",
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "total_bytes": 4294443008
+  },
+  "driver": "546.30",
+  "cpu_threads": 4,
+  "deterministic_algorithms": true,
+  "precision": "FP32; TF32 disabled; math SDPA",
+  "model_commit": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291",
+  "model_sha256": "7c01703240dbec5d554527dc666e35b3df8391d0b117fddc07afcf325a21d11c",
+  "data_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed"
+}

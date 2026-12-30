@@ -1,0 +1,101 @@
+{
+  "pilot_count": 45,
+  "final_count": 9,
+  "pilot_test_evaluations": 0,
+  "final_test_evaluations": 9,
+  "all_pilot_initializations_paired": true,
+  "all_pilot_batch_streams_paired": true,
+  "all_final_tests_after_freeze": true,
+  "trace_checks": {
+    "final_adamw_lr0.01_wd1e-05_s101_n1200": true,
+    "final_adamw_lr0.01_wd1e-05_s202_n1200": true,
+    "final_adamw_lr0.01_wd1e-05_s303_n1200": true,
+    "final_adam_l2_lr0.01_wd1e-07_s101_n1200": true,
+    "final_adam_l2_lr0.01_wd1e-07_s202_n1200": true,
+    "final_adam_l2_lr0.01_wd1e-07_s303_n1200": true,
+    "final_adam_lr0.01_wd0_s101_n1200": true,
+    "final_adam_lr0.01_wd0_s202_n1200": true,
+    "final_adam_lr0.01_wd0_s303_n1200": true,
+    "pilot_adamw_lr0.0003_wd0.001_s17_n400": true,
+    "pilot_adamw_lr0.0003_wd0.1_s17_n400": true,
+    "pilot_adamw_lr0.0003_wd1e-05_s17_n400": true,
+    "pilot_adamw_lr0.0003_wd1_s17_n400": true,
+    "pilot_adamw_lr0.001_wd0.001_s17_n400": true,
+    "pilot_adamw_lr0.001_wd0.1_s17_n400": true,
+    "pilot_adamw_lr0.001_wd1e-05_s17_n400": true,
+    "pilot_adamw_lr0.001_wd1_s17_n400": true,
+    "pilot_adamw_lr0.003_wd0.001_s17_n400": true,
+    "pilot_adamw_lr0.003_wd0.1_s17_n400": true,
+    "pilot_adamw_lr0.003_wd1e-05_s17_n400": true,
+    "pilot_adamw_lr0.003_wd1_s17_n400": true,
+    "pilot_adamw_lr0.01_wd0.001_s17_n400": true,
+    "pilot_adamw_lr0.01_wd0.1_s17_n400": true,
+    "pilot_adamw_lr0.01_wd1e-05_s17_n400": true,
+    "pilot_adamw_lr0.01_wd1_s17_n400": true,
+    "pilot_adamw_lr0.03_wd0.001_s17_n400": true,
+    "pilot_adamw_lr0.03_wd0.1_s17_n400": true,
+    "pilot_adamw_lr0.03_wd1e-05_s17_n400": true,
+    "pilot_adamw_lr0.03_wd1_s17_n400": true,
+    "pilot_adam_l2_lr0.0003_wd0.001_s17_n400": true,
+    "pilot_adam_l2_lr0.0003_wd0.1_s17_n400": true,
+    "pilot_adam_l2_lr0.0003_wd1e-05_s17_n400": true,
+    "pilot_adam_l2_lr0.0003_wd1e-07_s17_n400": true,
+    "pilot_adam_l2_lr0.001_wd0.001_s17_n400": true,
+    "pilot_adam_l2_lr0.001_wd0.1_s17_n400": true,
+    "pilot_adam_l2_lr0.001_wd1e-05_s17_n400": true,
+    "pilot_adam_l2_lr0.001_wd1e-07_s17_n400": true,
+    "pilot_adam_l2_lr0.003_wd0.001_s17_n400": true,
+    "pilot_adam_l2_lr0.003_wd0.1_s17_n400": true,
+    "pilot_adam_l2_lr0.003_wd1e-05_s17_n400": true,
+    "pilot_adam_l2_lr0.003_wd1e-07_s17_n400": true,
+    "pilot_adam_l2_lr0.01_wd0.001_s17_n400": true,
+    "pilot_adam_l2_lr0.01_wd0.1_s17_n400": true,
+    "pilot_adam_l2_lr0.01_wd1e-05_s17_n400": true,
+    "pilot_adam_l2_lr0.01_wd1e-07_s17_n400": true,
+    "pilot_adam_l2_lr0.03_wd0.001_s17_n400": true,
+    "pilot_adam_l2_lr0.03_wd0.1_s17_n400": true,
+    "pilot_adam_l2_lr0.03_wd1e-05_s17_n400": true,
+    "pilot_adam_l2_lr0.03_wd1e-07_s17_n400": true,
+    "pilot_adam_lr0.0003_wd0_s17_n400": true,
+    "pilot_adam_lr0.001_wd0_s17_n400": true,
+    "pilot_adam_lr0.003_wd0_s17_n400": true,
+    "pilot_adam_lr0.01_wd0_s17_n400": true,
+    "pilot_adam_lr0.03_wd0_s17_n400": true,
+    "smoke_adam_lr0.001_wd0_s17_n50": true
+  },
+  "images": {
+    "lm_learning_curves.png": {
+      "size": [
+        2064,
+        840
+      ],
+      "format": "PNG"
+    },
+    "lm_decay_mechanism.png": {
+      "size": [
+        2064,
+        840
+      ],
+      "format": "PNG"
+    }
+  },
+  "source_hashes": {
+    "nanogpt_model.py": "7c01703240dbec5d554527dc666e35b3df8391d0b117fddc07afcf325a21d11c",
+    "tinyshakespeare.txt": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed"
+  },
+  "final_pairing": {
+    "101": {
+      "init": true,
+      "batches": true
+    },
+    "202": {
+      "init": true,
+      "batches": true
+    },
+    "303": {
+      "init": true,
+      "batches": true
+    }
+  },
+  "all_checks_passed": true
+}
