@@ -161,7 +161,6 @@ def load_data():
         "split_lengths": {k: len(v) for k, v in splits.items()},
         "split_policy": "contiguous 90/5/5; both inputs and targets stay within each split",
     }
-    write_json(ROOT / "data" / "metadata.json", metadata)
     return splits, metadata
 
 
@@ -427,6 +426,7 @@ def main():
     args.out.mkdir(parents=True, exist_ok=True)
     record_environment(args.out / "environment.json", environment(args.device))
     splits, metadata = load_data()
+    write_json(args.out / "metadata.json", metadata)
     if args.stage == "smoke":
         cfg = run_config("adam", 0.001, 0.0, 17, "smoke", 50, args)
         result = run_one(cfg, splits, metadata, args.out, args.device)
